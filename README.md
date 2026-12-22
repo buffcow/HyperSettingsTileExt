@@ -79,8 +79,8 @@ USB 网络共享以系统实际报告的共享状态为准，并保留系统的�
 
 项目配置了 GitHub Actions 工作流：
 
-- 推送至 `dev` 分支或手动触发工作流时，会自动触发 Release APK 构建。
-- 在 GitHub Actions 中签名需在仓库配置以下 Repository secrets：
+- 推送至 `main` 分支或手动触发工作流时，会构建 Release APK。
+- 配齐以下 Repository secrets 后使用正式签名，缺少任一项时自动使用 debug 签名：
   - `KEYSTORE_BASE64`：Keystore 文件的 Base64 编码
   - `KEYSTORE_PASSWORD`：密钥库密码 / 密钥密码
   - `KEY_ALIAS`：密钥别名
